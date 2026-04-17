@@ -1,0 +1,186 @@
+/* Reset cơ bản */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Body */
+body {
+    background: #f5f7fa;
+    padding: 20px;
+}
+
+/* Thanh search + sort */
+body > div:first-child {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+/* Input search */
+#search {
+    flex: 1;
+    padding: 10px 14px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+    transition: 0.2s;
+}
+
+#search:focus {
+    outline: none;
+    border-color: #4a90e2;
+}
+
+/* Select sort */
+#sortBy {
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #ccc;
+    cursor: pointer;
+}
+
+/* Button search */
+button {
+    padding: 10px 16px;
+    border: none;
+    border-radius: 8px;
+    background: #4a90e2;
+    color: white;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+button:hover {
+    background: #357abd;
+}
+
+/* Disabled button */
+button:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+/* Total */
+#total {
+    margin-bottom: 20px;
+    font-size: 20px;
+    color: #333;
+}
+
+/* Container sản phẩm */
+.contain-items {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(220px, 1fr));
+    gap: 20px;
+}
+
+/* Card */
+.card {
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+    transition: 0.25s;
+    cursor: pointer;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Hình ảnh */
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+    aspect-ratio: 1/1;
+}
+
+/* Nội dung */
+.contents {
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.contents h3 {
+    font-size: 16px;
+    color: #333;
+}
+
+.contents span {
+    font-size: 14px;
+    color: #666;
+}
+
+/* Pagination container */
+.containPage {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+}
+
+/* Pagination numbers */
+#pagination {
+    display: flex;
+    gap: 6px;
+}
+
+/* Pagination button */
+#pagination button {
+    background: white;
+    border: 1px solid #ccc;
+    color: #333;
+    min-width: 38px;
+}
+
+#pagination button:hover {
+    background: #4a90e2;
+    color: white;
+}
+
+/* Active page */
+.classA {
+    background: #4a90e2 !important;
+    color: white !important;
+    border-color: #4a90e2 !important;
+}
+#detail{
+    width: 800px;
+    height: 500px;
+   background-color: #ccc;
+    position: absolute;
+    top: 100px;
+    left:400px;
+    z-index: 20;
+    border-radius: 12px;
+   
+    box-shadow: 0 4px 10px #333;
+   
+    padding: 10px;
+
+}
+#detail div{
+    width: 55%;
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    justify-content: center;
+    padding: 10px;
+    border: 1px solid #333;
+}
+#detail img{
+    width: 45%;
+    height: auto;
+    background-color: #fff;
+}
+
+.close-btn{
+    position: absolute;
+}

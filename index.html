@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="detail" class="detail" style="display: none;">
+
+    </div>
+    <div>
+        <input id="search" type="text" placeholder="Search...">
+        <select id="sortBy">
+            <option value="title,asc">A-Z</option>
+            <option value="title,desc">Z-A</option>
+            <option value="price,asc">Giá tăng dần</option>
+            <option value="price,desc">Giá giảm dần</option>
+        </select>
+        <button onclick="handleSearch()">Search</button>
+    </div>
+    <h2 id="total">Total: 10</h2>
+    <div class="contain-items" id="list-product">
+        
+    </div>
+    
+    <div class="containPage">
+        <button id="prev" onclick="handlePrev()">Prev</button>
+        <div id="pagination"></div>
+        <button id="next" onclick="handleNext()">Next</button>
+    </div>
+
+    <script src="main.js"></script>
+</body>
+</html>
